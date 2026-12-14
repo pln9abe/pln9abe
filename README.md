@@ -1,7 +1,7 @@
-- 👋 Hi, I’m @pln9abe
-- 👀 I’m interested in programming  
-- 🌱 I’m currently learning Ruby on Rails
-- 📫 How to reach me : abe@philippinedev.com
+- 👋 Hi, I’m Abe
+- 👀 I’m interested in backend programming (exploring Frontend technologies)  
+- 🌱 Experienced developer using Java, Spring Boot, and GoLang
+- 📫 How to reach me : bernabe.cambarihanjr@gmail.com
 
 <!---
 pln9abe/pln9abe is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
